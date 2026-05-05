@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+
+ .page-header{
+ 	font-family: playfair display bold;
+ 	font-size: 20px;
+    center
+     border: 1px solid black; 
+     max-width: 1250px;
+    margin-left: 300px;
+    margin-right: 300px;
+    background-color: #d3d3d3;	
+     }
+     .intro-images{
+    max-width: 100%;
+    margin-left: 500px;
+}
+ .byline{
+ 	font-family: playfair display;
+ 	font-size: 16px;
+    max-width: 1250px;
+    margin-left: 300px;
+    margin-right: 300px;
+    color: navy;
+  }
+
+  .author-date{
+font-family:Barlow Condensed ;
+font-size: 12px;
+line-height: 5px;
+margin-left: 300px;
+margin-right: 300px;
+  }
+  .story{
+    font-family:playfair display ;
+    font-size: 14px;
+    max-width: 1250px;
+    margin-left: 300px;
+    margin-right: 300px;
+    center
+    
+
+  }
+ .story-text{
+    background-color:#F8F9FA ;
+    border: solid 1px #F8F9FA;
+ }
+.choropleth-maps{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    border: solid navy 2px;
+}
+    
+.choropleth-maps-caption{
+    font-family:Barlow Condensed;
+    font-size: 12px;
+}
+
+.Kathy-hochul-img{
+    max-width: 100%;
+}
+.picture-caption{
+font-family:Barlow Condensed ;
+font-size: 12px;
+line-height: 5px;
+}
